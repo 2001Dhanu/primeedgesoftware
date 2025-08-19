@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Portfolio | PrimeEdge Software</title>
+    <meta name="description" content="Explore our portfolio of software development projects including AI solutions, mobile apps, and custom software">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Navigation (same as index.html) -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-primary">Prime</span><span class="logo-edge">Edge</span>
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="contact.html" class="nav-cta">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Portfolio Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our <span>Portfolio</span></h1>
+            <p>Explore our recent projects and case studies</p>
+        </div>
+    </section>
+
+    <!-- Portfolio Filters -->
+    <section class="portfolio-filters">
+        <div class="container">
+            <ul class="filter-menu">
+                <li class="active" data-filter="*">All Projects</li>
+                <li data-filter=".ai">AI/ML</li>
+                <li data-filter=".mobile">Mobile</li>
+                <li data-filter=".web">Web</li>
+                <li data-filter=".iot">IoT</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio-grid">
+        <div class="container">
+            <div class="grid">
+                <!-- Siren Detection Project -->
+                <div class="portfolio-item ai iot" id="siren">
+                    <div class="portfolio-image">
+                        <img src="images/siren-project.jpg" alt="Siren Detection System">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h3>Real-Time Siren Detection</h3>
+                                <p>AI-powered emergency vehicle detection system</p>
+                                <a href="portfolio-single.html" class="btn btn-outline">View Case Study</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Real-Time Siren Detection</h3>
+                        <div class="portfolio-tags">
+                            <span>AI/ML</span>
+                            <span>IoT</span>
+                            <span>Python</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- ParkEase Project -->
+                <div class="portfolio-item mobile" id="parkease">
+                    <div class="portfolio-image">
+                        <img src="images/parkease-project.jpg" alt="ParkEase Smart Parking">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h3>ParkEase</h3>
+                                <p>Smart parking mobile application</p>
+                                <a href="portfolio-single.html" class="btn btn-outline">View Case Study</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>ParkEase</h3>
+                        <div class="portfolio-tags">
+                            <span>Mobile</span>
+                            <span>Flutter</span>
+                            <span>Firebase</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- LMS Project -->
+                <div class="portfolio-item web" id="lms">
+                    <div class="portfolio-image">
+                        <img src="images/lms-project.jpg" alt="Learning Management System">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h3>EduTrack LMS</h3>
+                                <p>Custom learning management system</p>
+                                <a href="portfolio-single.html" class="btn btn-outline">View Case Study</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>EduTrack LMS</h3>
+                        <div class="portfolio-tags">
+                            <span>Web</span>
+                            <span>React</span>
+                            <span>Node.js</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Inventory System -->
+                <div class="portfolio-item web" id="inventory">
+                    <div class="portfolio-image">
+                        <img src="images/inventory-project.jpg" alt="Inventory Management System">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h3>StockWise</h3>
+                                <p>Inventory management solution</p>
+                                <a href="portfolio-single.html" class="btn btn-outline">View Case Study</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>StockWise</h3>
+                        <div class="portfolio-tags">
+                            <span>Web</span>
+                            <span>Django</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Health App -->
+                <div class="portfolio-item mobile ai" id="health">
+                    <div class="portfolio-image">
+                        <img src="images/health-project.jpg" alt="Health Monitoring App">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h3>VitalTrack</h3>
+                                <p>AI-powered health monitoring</p>
+                                <a href="portfolio-single.html" class="btn btn-outline">View Case Study</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>VitalTrack</h3>
+                        <div class="portfolio-tags">
+                            <span>Mobile</span>
+                            <span>AI</span>
+                            <span>Flutter</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Smart Home -->
+                <div class="portfolio-item iot" id="smart-home">
+                    <div class="portfolio-image">
+                        <img src="images/smarthome-project.jpg" alt="Smart Home System">
+                        <div class="portfolio-overlay">
+                            <div class="overlay-content">
+                                <h3>HomeControl</h3>
+                                <p>IoT smart home automation</p>
+                                <a href="portfolio-single.html" class="btn btn-outline">View Case Study</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>HomeControl</h3>
+                        <div class="portfolio-tags">
+                            <span>IoT</span>
+                            <span>Raspberry Pi</span>
+                            <span>Node.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center load-more">
+                <a href="#" class="btn btn-outline">Load More Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials alt-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Client <span>Testimonials</span></h2>
+                <p class="section-subtitle">What our clients say about working with us</p>
+            </div>
+            
+            <div class="testimonial-slider">
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <p>"PrimeEdge delivered an exceptional AI solution that has transformed our operations. Their team was professional, innovative, and met all our requirements ahead of schedule."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/client1.jpg" alt="Client">
+                        <div class="author-info">
+                            <h4>Client Name</h4>
+                            <p>CEO, Company Name</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <p>"The mobile app developed by PrimeEdge exceeded our expectations. Their Flutter expertise allowed us to launch on both iOS and Android simultaneously with perfect performance."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/client2.jpg" alt="Client">
+                        <div class="author-info">
+                            <h4>Client Name</h4>
+                            <p>CTO, Company Name</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <p>"Working with PrimeEdge on our custom web platform was a seamless experience. They understood our vision and delivered a solution that has scaled perfectly with our growth."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="images/client3.jpg" alt="Client">
+                        <div class="author-info">
+                            <h4>Client Name</h4>
+                            <p>Director, Company Name</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Have a Project in Mind?</h2>
+            <p>Let's discuss how we can help bring your vision to life with cutting-edge technology.</p>
+            <a href="contact.html" class="btn btn-primary">Get Started Today</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-primary">Prime</span><span class="logo-edge">Edge</span>
+                    </a>
+                    <p>Innovative software solutions for startups, businesses, and enterprises.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-services">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html#web">Web Development</a></li>
+                        <li><a href="services.html#mobile">Mobile Apps</a></li>
+                        <li><a href="services.html#ai">AI Solutions</a></li>
+                        <li><a href="services.html#iot">IoT Systems</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> contact@primeedgesoftware.com</li>
+                        <li><i class="fas fa-phone"></i> +92 XXX XXXXXXX</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Lahore, Pakistan</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 PrimeEdge Software. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/portfolio.js"></script>
+</body>
+</html>
